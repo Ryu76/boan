@@ -1,0 +1,20 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment / local overrides
+.env
+.env.local
+*.local
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+
+# Python cache / virtual environments
+__pycache__/
+.venv/

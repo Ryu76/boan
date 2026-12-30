@@ -18,3 +18,7 @@ desktop.ini
 # Python cache / virtual environments
 __pycache__/
 .venv/
+
+# Local-only logs and agent rules
+DEVLOG.md
+GEMINI.md
